@@ -1,0 +1,12 @@
+.resource-title { font-size: 20px; font-weight: bold; margin-bottom: 16px; }
+.resource-cards { display:flex; gap:16px; flex-wrap:wrap; }
+.resource-cards .card { flex:1 1 calc(33% - 16px); min-width:220px; background:#fff; border:1px solid #eee; border-radius:8px; padding:14px; box-shadow:0 4px 10px rgba(0,0,0,0.03); }
+.card-text h4 { margin-bottom:8px; color:#333; }
+.card-text p { color:#666; margin-bottom:8px; }
+.card-text a { color:#0066cc; }
+@media (max-width:900px){ .resource-cards .card{ flex:1 1 100%; } }
+
+
+html, body { height: 100%; }
+body { display:flex; flex-direction:column; min-height:100vh; }
+main.resource-nav { flex:1; display:block; }

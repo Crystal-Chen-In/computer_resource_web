@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java 实战项目集合 - 计算机学习资源导航站</title>
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/learn.css">
+</head>
+<body>
+    <header class="header-top">
+        <div class="logo"><a href="./index.html" style="color: #333; text-decoration: none;">计算机学习资源导航站</a></div>
+        <input type="text" class="search-box" placeholder="搜索学习资源...">
+    </header>
+    <nav class="nav-main">
+        <ul>
+            <li>
+                <a href="#">学习区</a>
+                <ul class="sub-nav">
+                    <li><a href="./learn_c.html">C/C++</a></li>
+                    <li><a href="./learn_java.html">Java</a></li>
+                    <li><a href="./learn_ds.html">数据结构与算法</a></li>
+                    <li><a href="./learn_tool.html">开发工具教程</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">讨论区</a>
+                <ul class="sub-nav">
+                    <li><a href="./discuss_question.html">学习问题交流</a></li>
+                    <li><a href="./discuss_experience.html">工作经验分享</a></li>
+                    <li><a href="./collect.html">收藏页</a></li>
+                </ul>
+            </li>
+            <li><a href="./feedback.html">反馈页</a></li>
+            <li><a href="./about.html">关于我们</a></li>
+        </ul>
+    </nav>
+
+    <main class="resource-nav" style="max-width:1100px; margin:20px auto;">
+        <h3 class="resource-title">Java - 实战练手</h3>
+        <div class="content-section">
+                <div class="card">
+                    <img src="./img/practice.png" alt="在线图书管理系统（Spring Boot）" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">在线图书管理系统（Spring Boot）</a></h4>
+                        <p class="card-desc">实现图书增删改查、借阅和归还。</p>
+                        <p class="card-crowd">适合人群：适合 Java Web 入门项目。</p>
+                        <p class="card-improve">可以提升：练习 REST 接口和数据库交互。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/practice.png" alt="博客系统（Spring Boot + MySQL）" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">博客系统（Spring Boot + MySQL）</a></h4>
+                        <p class="card-desc">实现文章发布、评论和用户认证。</p>
+                        <p class="card-crowd">适合人群：适合综合练手。</p>
+                        <p class="card-improve">可以提升：掌握权限、分页和内容管理。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/practice.png" alt="微服务商城系统（Spring Cloud）" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">微服务商城系统（Spring Cloud）</a></h4>
+                        <p class="card-desc">拆分商品、订单、用户等服务。</p>
+                        <p class="card-crowd">适合人群：适合进阶后端学习者。</p>
+                        <p class="card-improve">可以提升：理解服务治理和分布式调用。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/practice.png" alt="消息队列异步处理示例" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">消息队列异步处理示例</a></h4>
+                        <p class="card-desc">用 RabbitMQ/Kafka 实现异步任务。</p>
+                        <p class="card-crowd">适合人群：适合学习中间件的人。</p>
+                        <p class="card-improve">可以提升：掌握消息生产、消费和重试。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/practice.png" alt="权限认证系统（OAuth2/JWT）" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">权限认证系统（OAuth2/JWT）</a></h4>
+                        <p class="card-desc">实现登录、授权和接口保护。</p>
+                        <p class="card-crowd">适合人群：适合后端安全入门。</p>
+                        <p class="card-improve">可以提升：理解 Token、角色和权限模型。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/practice.png" alt="日志分析示例（ELK）" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">日志分析示例（ELK）</a></h4>
+                        <p class="card-desc">收集、检索和可视化应用日志。</p>
+                        <p class="card-crowd">适合人群：适合运维与后端学习者。</p>
+                        <p class="card-improve">可以提升：掌握日志链路和问题排查。</p>
+                    </div>
+                </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-text">
+            <p>资源来源：公开免费学习平台整理 | 免责声明：本站仅作学习交流使用，不涉及商业用途</p>
+            <p>© 2026 计算机学习资源导航站 - 高效学习，快乐编程</p>
+        </div>
+    </footer>
+    <script src="./js/search.js"></script>
+</body>
+</html>

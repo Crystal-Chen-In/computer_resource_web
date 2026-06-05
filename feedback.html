@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>反馈页 - 计算机学习资源导航站</title>
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/feedback.css">
+</head>
+<body>
+    <header class="header-top">
+        <div class="logo"><a href="./index.html" style="color: #333; text-decoration: none;">计算机学习资源导航站</a></div>
+        <input type="text" class="search-box" placeholder="搜索学习资源...">
+    </header>
+    <nav class="nav-main">
+        <ul>
+            <li>
+                <a href="#">学习区</a>
+                <ul class="sub-nav">
+                    <li><a href="./learn_c.html">C/C++</a></li>
+                    <li><a href="./learn_java.html">Java</a></li>
+                    <li><a href="./learn_ds.html">数据结构与算法</a></li>
+                    <li><a href="./learn_tool.html">开发工具教程</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">讨论区</a>
+                <ul class="sub-nav">
+                    <li><a href="./discuss_question.html">学习问题交流</a></li>
+                    <li><a href="./discuss_experience.html">工作经验分享</a></li>
+                    <li><a href="./collect.html">收藏页</a></li>
+                </ul>
+            </li>
+            <li><a href="./feedback.html">反馈页</a></li>
+            <li><a href="./about.html">关于我们</a></li>
+        </ul>
+    </nav>
+
+    <main class="feedback-container">
+        <h3 class="resource-title">反馈页</h3>
+        <form id="feedbackForm" class="feedback-form">
+            <div class="form-row"><label>昵称</label><input type="text" name="name" placeholder="请输入昵称"></div>
+            <div class="form-row"><label>邮箱</label><input type="email" name="email" placeholder="请输入邮箱"></div>
+            <div class="form-row"><label>反馈类型</label><select name="category"><option value="resource">资源建议</option><option value="bug">问题反馈</option><option value="experience">使用体验</option><option value="other">其他</option></select></div>
+            <div class="form-row"><label>满意度</label><select name="rating"><option value="5">非常满意</option><option value="4">满意</option><option value="3">一般</option><option value="2">不满意</option></select></div>
+            <div class="form-row"><label>反馈内容</label><textarea name="message" rows="8" placeholder="请输入你的建议或问题" required></textarea></div>
+            <div class="form-actions"><button type="reset" class="btn-secondary">重置</button><button type="submit" class="btn-primary">提交反馈</button></div>
+        </form>
+        <div id="feedbackResult" class="feedback-result"></div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-text">
+            <p>资源来源：公开免费学习平台整理 | 免责声明：本站仅作学习交流使用，不涉及商业用途</p>
+            <p>© 2026 计算机学习资源导航站 - 高效学习，快乐编程</p>
+        </div>
+    </footer>
+    <script src="./js/feedback.js"></script>
+    <script src="./js/search.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body > main.resource-nav {
+    flex: 1 0 auto;
+    width: calc(100% - 40px);
+}
+
+.resource-title { margin-top: 20px; }
+body > main.resource-nav .resource-title {
+    margin-top: 34px;
+    margin-bottom: 22px;
+}
+body > main.resource-nav .resource-title:first-child {
+    margin-top: 20px;
+}
+body > main.resource-nav .content-section {
+    margin-bottom: 36px;
+}
+body > main.resource-nav p {
+    font-size: 16px;
+}
+.about-intro .card { background: #fff; border: 1px solid #eee; border-radius: 8px; }
+.about-intro .card p { margin: 0; color: #444; line-height: 1.75; }
+.card { background:#fff; border:1px solid #eee; border-radius:8px; }
+.feedback-form .form-row { margin-bottom:12px; display:flex; flex-direction:column; }
+.feedback-form label { font-weight:bold; margin-bottom:6px; }
+.feedback-form input, .feedback-form textarea { padding:10px; border:1px solid #ddd; border-radius:6px; }
+.form-actions { margin-top:8px; }
+@media (max-width:768px){ .site-intro{ padding:16px; } }
+.about-contact a,
+body > main.resource-nav a.about-feedback-link {
+    color: #0066cc !important;
+    text-decoration: none;
+}
+.about-contact a:hover,
+body > main.resource-nav a.about-feedback-link:hover {
+    color: #004a99 !important;
+    text-decoration: underline;
+}

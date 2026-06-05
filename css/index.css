@@ -1,0 +1,144 @@
+.site-intro {
+    max-width: 1160px;
+    margin: 0 auto 20px;
+    padding: 30px;
+    background-color: #e6f7e6;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    flex-wrap: wrap;
+}
+.intro-text {
+    max-width: 600px;
+    text-align: right;
+
+    width: 100%;
+}
+.intro-text h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+
+.resource-nav {
+    max-width: 1160px;
+    margin: 0 auto;
+}
+.resource-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #0066cc;
+}
+
+.resource-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.card-category {
+    width: calc(25% - 15px);
+    padding: 20px;
+    color: #fff;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+
+    min-width: 120px;
+}
+
+.card-c {
+    background-color: #ffcc99;
+}
+.card-java {
+    background-color: #ff9966;
+}
+.card-ds {
+    background-color: #99cc99;
+}
+.card-tool {
+    background-color: #66cccc;
+}
+
+.card-content {
+    width: calc(75% - 5px);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    flex: 1;
+}
+.resource-card {
+    width: calc(33.33% - 10px);
+    border: 1px solid #ddd;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+
+    min-width: 280px;
+    flex: 1;
+}
+.resource-card img {
+    width: 60px;
+    height: 80px;
+    background-color: #eee;
+    margin-right: 15px;
+
+    flex-shrink: 0;
+}
+.card-text h4 {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.card-text p {
+    font-size: 14px;
+    color: #666;
+}
+
+
+.discuss-area {
+    margin-top: 30px;
+    height: 200px;
+    background: linear-gradient(135deg, #fff9e6 50%, #e6f0ff 50%);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.discuss-item {
+    text-align: center;
+    font-weight: bold;
+}
+.discuss-item a {
+    padding: 8px 15px;
+    background-color: #0066cc;
+    color: #fff;
+    border-radius: 4px;
+    display: inline-block;
+    margin-top: 10px;
+}
+.discuss-item a:hover {
+    background-color: #3399ff;
+}
+
+
+@media (max-width: 768px) {
+    .resource-cards {
+        flex-direction: column;
+    }
+    .card-category {
+        width: 100%;
+    }
+    .card-content {
+        width: 100%;
+    }
+    .resource-card {
+        width: 100%;
+    }
+}

@@ -1,0 +1,129 @@
+.learn-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 20px auto;
+    gap: 20px;
+}
+
+.side-nav {
+    width: 220px;
+    background-color: #0066cc;
+    color: #fff;
+    padding: 15px 0;
+    border-radius: 4px;
+}
+
+.main-category {
+    font-size: 18px; 
+    font-weight: bold;
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    background-color: #0066cc;
+}
+
+.sub-category {
+    font-weight: bold;
+    padding: 10px 20px;
+    margin-top: 5px;
+}
+
+.sub-content {
+    list-style: none;
+    padding-left: 30px;
+}
+.sub-content li {
+    padding: 8px 0;
+    padding-left: 8px;
+    margin-left: -8px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.sub-content li:hover {
+    background-color: #3399ff;
+}
+
+.sub-content li a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+}
+
+.content-area {
+    flex: 1;
+}
+
+.content-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    background-color: #e6f7e6;
+    padding: 15px 20px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    border-bottom: 2px solid #0066cc;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+.section-title .more-link {
+    margin-left: auto;
+    color: #333;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.section-title .more-link:hover {
+    color: #0066cc;
+}
+
+.card {
+    display: flex;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 20px;
+    gap: 20px;
+    transition: box-shadow 0.2s;
+}
+.card:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+/* 卡片图片 */
+.card-img {
+    width: 80px;
+    height: 100px;
+    background-color: #eee;
+    object-fit: cover;
+}
+
+.card-info {
+    flex: 1;
+}
+
+.card-name a {
+    color: #333;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.card-name a:hover {
+    color: #0066cc;
+}
+
+.card-desc, .card-crowd, .card-improve {
+    font-size: 14px;
+    color: #666;
+    margin-top: 8px;
+    line-height: 1.5;
+}

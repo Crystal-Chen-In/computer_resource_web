@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>计算机学习资源导航站</title>
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+    <header class="header-top">
+        <div class="logo"><a href="./index.html" style="color: #333; text-decoration: none;">计算机学习资源导航站</a></div>
+        <input type="text" class="search-box" placeholder="搜索学习资源...">
+    </header>
+    <nav class="nav-main">
+        <ul>
+            <li>
+                <a href="#">学习区</a>
+                <ul class="sub-nav">
+                    <li><a href="./learn_c.html">C/C++</a></li>
+                    <li><a href="./learn_java.html">Java</a></li>
+                    <li><a href="./learn_ds.html">数据结构与算法</a></li>
+                    <li><a href="./learn_tool.html">开发工具教程</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">讨论区</a>
+                <ul class="sub-nav">
+                    <li><a href="./discuss_question.html">学习问题交流</a></li>
+                    <li><a href="./discuss_experience.html">工作经验分享</a></li>
+                    <li><a href="./collect.html">收藏页</a></li>
+                </ul>
+            </li>
+            <li><a href="./feedback.html">反馈页</a></li>
+            <li><a href="./about.html">关于我们</a></li>
+        </ul>
+    </nav>
+
+    <section class="site-intro">
+        <div class="intro-text">
+            <h3>计算机学习资源导航站</h3>
+            <p>本站整理 C/C++、Java、数据结构与算法、开发工具等方向的学习资源，提供书籍、课程、项目和交流入口，帮助学习者更高效地成长。</p>
+        </div>
+    </section>
+    <section class="resource-nav">
+        <h3 class="resource-title">资源导航</h3>
+        <div class="resource-cards">
+            <div class="card-category card-c"><a href="./learn_c.html">C/C++</a></div>
+            <div class="card-content">
+                <div class="resource-card">
+                    <img src="./img/book.png" alt="C程序设计语言（第2版）">
+                    <div class="card-text">
+                        <h4>C程序设计语言（第2版）</h4>
+                        <p>经典 C 语言入门教材，作者 Kernighan & Ritchie。</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <img src="./img/course.png" alt="慕课网：C语言入门到实战">
+                    <div class="card-text">
+                        <h4>慕课网：C语言入门到实战</h4>
+                        <p>系统讲解 C 语言基础和项目实践。</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <img src="./img/practice.png" alt="控制台贪吃蛇（C++）">
+                    <div class="card-text">
+                        <h4>控制台贪吃蛇（C++）</h4>
+                        <p>练习数据结构和游戏逻辑，实现移动、碰撞和计分。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="resource-cards">
+            <div class="card-category card-java"><a href="./learn_java.html">Java</a></div>
+            <div class="card-content">
+                <div class="resource-card">
+                    <img src="./img/book.png" alt="Java核心技术">
+                    <div class="card-text">
+                        <h4>Java核心技术</h4>
+                        <p>Java 基础、集合、并发和 GUI 的系统教材。</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <img src="./img/course.png" alt="Spring Boot 实战（慕课网）">
+                    <div class="card-text">
+                        <h4>Spring Boot 实战（慕课网）</h4>
+                        <p>通过项目学习 Spring Boot 开发。</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <img src="./img/practice.png" alt="在线图书管理系统（Spring Boot）">
+                    <div class="card-text">
+                        <h4>在线图书管理系统（Spring Boot）</h4>
+                        <p>实现图书增删改查、借阅和归还。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="resource-cards">
+            <div class="card-category card-ds"><a href="./learn_ds.html">数据结构与算法</a></div>
+            <div class="card-content">
+                <div class="resource-card">
+                    <img src="./img/book.png" alt="算法导论">
+                    <div class="card-text">
+                        <h4>算法导论</h4>
+                        <p>算法分析与设计的权威教材。</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <img src="./img/course.png" alt="算法动画可视化（B站）">
+                    <div class="card-text">
+                        <h4>算法动画可视化（B站）</h4>
+                        <p>用动画演示常见算法。</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <img src="./img/practice.png" alt="图论可视化工具">
+                    <div class="card-text">
+                        <h4>图论可视化工具</h4>
+                        <p>展示图的遍历和最短路径过程。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="resource-cards">
+            <div class="card-category card-tool"><a href="./learn_tool.html">开发工具教程</a></div>
+            <div class="card-content">
+                <div class="resource-card">
+                    <img src="./img/book.png" alt="Pro Git">
+                    <div class="card-text">
+                        <h4>Pro Git</h4>
+                        <p>Git 使用与原理的经典资料。</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <img src="./img/course.png" alt="Git 入门到精通（Pluralsight）">
+                    <div class="card-text">
+                        <h4>Git 入门到精通（Pluralsight）</h4>
+                        <p>Git 基础、分支和团队协作。</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <img src="./img/practice.png" alt="CI/CD 流水线示例">
+                    <div class="card-text">
+                        <h4>CI/CD 流水线示例</h4>
+                        <p>使用 Jenkins/GitHub Actions 构建流水线。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="discuss-area">
+            <div class="discuss-item">
+                <h4>学习问题交流</h4>
+                <a href="./discuss_question.html">立即交流</a>
+            </div>
+            <div class="discuss-item">
+                <h4>工作经验分享</h4>
+                <a href="./discuss_experience.html">查看分享</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-text">
+            <p>资源来源：公开免费学习平台整理 | 免责声明：本站仅作学习交流使用，不涉及商业用途</p>
+            <p>© 2026 计算机学习资源导航站 - 高效学习，快乐编程</p>
+        </div>
+    </footer>
+    <script src="./js/search.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>工作经验分享 - 计算机学习资源导航站</title>
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/discuss.css">
+</head>
+<body>
+    <header class="header-top">
+        <div class="logo"><a href="./index.html" style="color: #333; text-decoration: none;">计算机学习资源导航站</a></div>
+        <input type="text" class="search-box" placeholder="搜索学习资源...">
+    </header>
+    <nav class="nav-main">
+        <ul>
+            <li>
+                <a href="#">学习区</a>
+                <ul class="sub-nav">
+                    <li><a href="./learn_c.html">C/C++</a></li>
+                    <li><a href="./learn_java.html">Java</a></li>
+                    <li><a href="./learn_ds.html">数据结构与算法</a></li>
+                    <li><a href="./learn_tool.html">开发工具教程</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">讨论区</a>
+                <ul class="sub-nav">
+                    <li><a href="./discuss_question.html">学习问题交流</a></li>
+                    <li><a href="./discuss_experience.html">工作经验分享</a></li>
+                    <li><a href="./collect.html">收藏页</a></li>
+                </ul>
+            </li>
+            <li><a href="./feedback.html">反馈页</a></li>
+            <li><a href="./about.html">关于我们</a></li>
+        </ul>
+    </nav>
+
+    <main class="discuss-container">
+        <section class="discuss-left">
+            <div class="new-post">
+                <h3>发布新内容</h3>
+                <form id="postForm">
+                    <input type="text" id="postTitle" placeholder="请输入标题（必填）" required>
+                    <select id="postTag">
+                        <option value="interview">面试经验</option>
+                        <option value="resume">简历优化</option>
+                        <option value="career">职业规划</option>
+                        <option value="project">项目总结</option>
+                        <option value="other">其他经验</option>
+                    </select>
+                    <textarea id="postContent" rows="6" placeholder="请输入你的问题、经验或建议（必填）" required></textarea>
+                    <div class="form-actions">
+                        <button type="reset" class="btn-secondary">重置</button>
+                        <button type="submit" class="btn-primary">发布</button>
+                    </div>
+                </form>
+            </div>
+            <div class="post-list">
+                <h3>最新内容</h3>
+                <ul id="posts"></ul>
+            </div>
+        </section>
+        <section class="discuss-right">
+            <div id="postDetail" class="post-detail">
+                <p class="placeholder">请选择内容查看详情、评论、点赞和收藏</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-text">
+            <p>资源来源：公开免费学习平台整理 | 免责声明：本站仅作学习交流使用，不涉及商业用途</p>
+            <p>© 2026 计算机学习资源导航站 - 高效学习，快乐编程</p>
+        </div>
+    </footer>
+    <script src="./js/discuss_experience.js"></script>
+    <script src="./js/search.js"></script>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据结构与算法学习资源 - 计算机学习资源导航站</title>
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/learn.css">
+</head>
+<body>
+    <header class="header-top">
+        <div class="logo"><a href="./index.html" style="color: #333; text-decoration: none;">计算机学习资源导航站</a></div>
+        <input type="text" class="search-box" placeholder="搜索学习资源...">
+    </header>
+    <nav class="nav-main">
+        <ul>
+            <li>
+                <a href="#">学习区</a>
+                <ul class="sub-nav">
+                    <li><a href="./learn_c.html">C/C++</a></li>
+                    <li><a href="./learn_java.html">Java</a></li>
+                    <li><a href="./learn_ds.html">数据结构与算法</a></li>
+                    <li><a href="./learn_tool.html">开发工具教程</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">讨论区</a>
+                <ul class="sub-nav">
+                    <li><a href="./discuss_question.html">学习问题交流</a></li>
+                    <li><a href="./discuss_experience.html">工作经验分享</a></li>
+                    <li><a href="./collect.html">收藏页</a></li>
+                </ul>
+            </li>
+            <li><a href="./feedback.html">反馈页</a></li>
+            <li><a href="./about.html">关于我们</a></li>
+        </ul>
+    </nav>
+
+    <div class="learn-container">
+        <aside class="side-nav">
+            <div class="main-category ">▶ C/C++</div>
+            <div class="sub-category">好书推荐</div>
+            <ul class="sub-content">
+                <li><a href="./learn_c.html">C程序设计语言（第2版）</a></li>
+                <li><a href="./learn_c.html">C++ Primer（第5版）</a></li>
+                <li><a href="./learn_c.html">Effective C++</a></li>
+                <li><a href="./learn_c.html">深入理解计算机系统</a></li>
+            </ul>
+            <div class="sub-category">好课常听</div>
+            <ul class="sub-content">
+                <li><a href="./learn_c.html">慕课网：C语言入门到实战</a></li>
+                <li><a href="./learn_c.html">B站：C++ 实战教程</a></li>
+                <li><a href="./learn_c.html">Udemy：Modern C++ Practice</a></li>
+                <li><a href="./learn_c.html">Coursera：C++ For C Programmers</a></li>
+            </ul>
+            <div class="sub-category">实战练手</div>
+            <ul class="sub-content">
+                <li><a href="./learn_c.html">控制台贪吃蛇（C++）</a></li>
+                <li><a href="./learn_c.html">文件管理器（C++）</a></li>
+                <li><a href="./learn_c.html">简易 HTTP 服务器（C++）</a></li>
+                <li><a href="./learn_c.html">多线程文件下载器</a></li>
+            </ul>
+            <div class="main-category ">▶ Java</div>
+            <div class="sub-category">好书推荐</div>
+            <ul class="sub-content">
+                <li><a href="./learn_java.html">Java核心技术</a></li>
+                <li><a href="./learn_java.html">Java 编程思想</a></li>
+                <li><a href="./learn_java.html">Effective Java</a></li>
+                <li><a href="./learn_java.html">深入理解 Java 虚拟机</a></li>
+            </ul>
+            <div class="sub-category">好课常听</div>
+            <ul class="sub-content">
+                <li><a href="./learn_java.html">Spring Boot 实战（慕课网）</a></li>
+                <li><a href="./learn_java.html">Java Programming（Coursera）</a></li>
+                <li><a href="./learn_java.html">Java 高级语言（Pluralsight）</a></li>
+                <li><a href="./learn_java.html">Mastering Java（Udemy）</a></li>
+            </ul>
+            <div class="sub-category">实战练手</div>
+            <ul class="sub-content">
+                <li><a href="./learn_java.html">在线图书管理系统（Spring Boot）</a></li>
+                <li><a href="./learn_java.html">博客系统（Spring Boot + MySQL）</a></li>
+                <li><a href="./learn_java.html">微服务商城系统（Spring Cloud）</a></li>
+                <li><a href="./learn_java.html">消息队列异步处理示例</a></li>
+            </ul>
+            <div class="main-category active">▼ 数据结构与算法</div>
+            <div class="sub-category">好书推荐</div>
+            <ul class="sub-content">
+                <li><a href="#ds-books">算法导论</a></li>
+                <li><a href="#ds-books">算法（第4版）</a></li>
+                <li><a href="#ds-books">剑指 Offer</a></li>
+                <li><a href="#ds-books">挑战程序设计竞赛</a></li>
+            </ul>
+            <div class="sub-category">好课常听</div>
+            <ul class="sub-content">
+                <li><a href="#ds-courses">算法动画可视化（B站）</a></li>
+                <li><a href="#ds-courses">代码随想录算法训练营</a></li>
+                <li><a href="#ds-courses">Algorithms（Coursera/MIT）</a></li>
+                <li><a href="#ds-courses">LeetCode 题目讲解课程</a></li>
+            </ul>
+            <div class="sub-category">实战练手</div>
+            <ul class="sub-content">
+                <li><a href="#ds-projects">图论可视化工具</a></li>
+                <li><a href="#ds-projects">排序算法演示器</a></li>
+                <li><a href="#ds-projects">路径规划演示器（A*）</a></li>
+                <li><a href="#ds-projects">哈希表实现与性能测试</a></li>
+            </ul>
+            <div class="main-category ">▶ 开发工具教程</div>
+            <div class="sub-category">好书推荐</div>
+            <ul class="sub-content">
+                <li><a href="./learn_tool.html">Pro Git</a></li>
+                <li><a href="./learn_tool.html">学习 Docker</a></li>
+                <li><a href="./learn_tool.html">VS Code 实用技巧</a></li>
+                <li><a href="./learn_tool.html">CI/CD 实践指南</a></li>
+            </ul>
+            <div class="sub-category">好课常听</div>
+            <ul class="sub-content">
+                <li><a href="./learn_tool.html">Git 入门到精通（Pluralsight）</a></li>
+                <li><a href="./learn_tool.html">Docker 实战（Udemy）</a></li>
+                <li><a href="./learn_tool.html">Linux 系统管理（Coursera）</a></li>
+                <li><a href="./learn_tool.html">VS Code 高级配置（B站）</a></li>
+            </ul>
+            <div class="sub-category">实战练手</div>
+            <ul class="sub-content">
+                <li><a href="./learn_tool.html">CI/CD 流水线示例</a></li>
+                <li><a href="./learn_tool.html">本地开发环境（Docker Compose）</a></li>
+                <li><a href="./learn_tool.html">监控告警示例（Prometheus+Grafana）</a></li>
+                <li><a href="./learn_tool.html">日志收集分析示例（ELK）</a></li>
+            </ul>
+        </aside>
+        <main class="content-area">
+            <div class="content-title">数据结构与算法</div>
+            <div class="content-section" id="ds-books">
+                <h3 class="section-title">好书推荐 <a class="more-link" href="./ds_books.html">&gt;&gt;&gt;更多</a></h3>
+                <div class="card">
+                    <img src="./img/book.png" alt="算法导论" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">算法导论</a></h4>
+                        <p class="card-desc">算法分析与设计的权威教材。</p>
+                        <p class="card-crowd">适合人群：适合系统学习算法理论的人。</p>
+                        <p class="card-improve">可以提升：夯实复杂度、图论和动态规划基础。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/book.png" alt="算法（第4版）" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">算法（第4版）</a></h4>
+                        <p class="card-desc">用 Java 系统讲解常见算法和数据结构。</p>
+                        <p class="card-crowd">适合人群：适合需要代码实践的学习者。</p>
+                        <p class="card-improve">可以提升：提升实现和分析算法的能力。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/book.png" alt="剑指 Offer" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">剑指 Offer</a></h4>
+                        <p class="card-desc">面向面试的算法与编程题集。</p>
+                        <p class="card-crowd">适合人群：适合准备校招或社招面试的人。</p>
+                        <p class="card-improve">可以提升：训练高频题型和解题表达。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/book.png" alt="挑战程序设计竞赛" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">挑战程序设计竞赛</a></h4>
+                        <p class="card-desc">竞赛算法训练经典书。</p>
+                        <p class="card-crowd">适合人群：适合想提升算法强度的人。</p>
+                        <p class="card-improve">可以提升：掌握搜索、图论和高级数据结构。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="content-section" id="ds-courses">
+                <h3 class="section-title">好课常听 <a class="more-link" href="./ds_courses.html">&gt;&gt;&gt;更多</a></h3>
+                <div class="card">
+                    <img src="./img/course.png" alt="算法动画可视化（B站）" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">算法动画可视化（B站）</a></h4>
+                        <p class="card-desc">用动画演示常见算法。</p>
+                        <p class="card-crowd">适合人群：适合入门理解概念。</p>
+                        <p class="card-improve">可以提升：建立排序、搜索和图算法直觉。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/course.png" alt="代码随想录算法训练营" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">代码随想录算法训练营</a></h4>
+                        <p class="card-desc">系统刷题课程。</p>
+                        <p class="card-crowd">适合人群：适合准备面试的人。</p>
+                        <p class="card-improve">可以提升：形成题型分类和刷题节奏。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/course.png" alt="Algorithms（Coursera/MIT）" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">Algorithms（Coursera/MIT）</a></h4>
+                        <p class="card-desc">大学级算法课程。</p>
+                        <p class="card-crowd">适合人群：适合系统学习算法的人。</p>
+                        <p class="card-improve">可以提升：掌握严谨分析和经典模型。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/course.png" alt="LeetCode 题目讲解课程" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">LeetCode 题目讲解课程</a></h4>
+                        <p class="card-desc">按题型讲解高频题。</p>
+                        <p class="card-crowd">适合人群：适合刷题提升。</p>
+                        <p class="card-improve">可以提升：提高解题速度和代码表达。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="content-section" id="ds-projects">
+                <h3 class="section-title">实战练手 <a class="more-link" href="./ds_projects.html">&gt;&gt;&gt;更多</a></h3>
+                <div class="card">
+                    <img src="./img/practice.png" alt="图论可视化工具" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">图论可视化工具</a></h4>
+                        <p class="card-desc">展示图的遍历和最短路径过程。</p>
+                        <p class="card-crowd">适合人群：适合图算法学习者。</p>
+                        <p class="card-improve">可以提升：理解 BFS、DFS、Dijkstra 等算法。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/practice.png" alt="排序算法演示器" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">排序算法演示器</a></h4>
+                        <p class="card-desc">可视化冒泡、归并、快速排序。</p>
+                        <p class="card-crowd">适合人群：适合入门练手。</p>
+                        <p class="card-improve">可以提升：理解比较、交换和递归。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/practice.png" alt="路径规划演示器（A*）" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">路径规划演示器（A*）</a></h4>
+                        <p class="card-desc">实现 A* 算法可视化。</p>
+                        <p class="card-crowd">适合人群：适合想做交互项目的人。</p>
+                        <p class="card-improve">可以提升：掌握启发式搜索和路径重建。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./img/practice.png" alt="哈希表实现与性能测试" class="card-img">
+                    <div class="card-info">
+                        <h4 class="card-name"><a href="#">哈希表实现与性能测试</a></h4>
+                        <p class="card-desc">实现哈希函数和冲突处理。</p>
+                        <p class="card-crowd">适合人群：适合学习底层结构的人。</p>
+                        <p class="card-improve">可以提升：理解负载因子和扩容策略。</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-text">
+            <p>资源来源：公开免费学习平台整理 | 免责声明：本站仅作学习交流使用，不涉及商业用途</p>
+            <p>© 2026 计算机学习资源导航站 - 高效学习，快乐编程</p>
+        </div>
+    </footer>
+    <script src="./js/learn.js"></script>
+    <script src="./js/search.js"></script>
+</body>
+</html>

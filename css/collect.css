@@ -1,0 +1,133 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body > main.resource-nav {
+    flex: 1 0 auto;
+    width: calc(100% - 40px);
+}
+
+.collect-container {
+    max-width: 1160px;
+    margin: 20px auto;
+    padding: 0 10px;
+}
+
+
+.collect-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.collect-page main.collect-container {
+    flex: 1 0 auto;
+}
+.collect-intro {
+    background: #e8f1ff;
+    padding: 20px 22px;
+    border: 1px solid #d7e6ff;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
+.collect-intro h3 {
+    font-size: 22px;
+    color: #0066cc;
+    margin-bottom: 10px;
+}
+.collect-intro p {
+    color: #555;
+    line-height: 1.7;
+}
+.collect-list ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 16px;
+}
+.collect-item {
+    background: #fff;
+    border: 1px solid #e6efff;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+.collect-item .item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+.collect-item .item-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #222;
+}
+.collect-item .item-tag {
+    padding: 5px 10px;
+    background: #f0f7ff;
+    color: #0066cc;
+    border-radius: 999px;
+    font-size: 12px;
+}
+.collect-item .item-meta {
+    margin-top: 10px;
+    color: #666;
+    font-size: 13px;
+}
+.collect-item .item-summary {
+    margin-top: 14px;
+    color: #444;
+    line-height: 1.75;
+    white-space: pre-wrap;
+}
+.collect-actions {
+    margin-top: 16px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+.collect-actions .btn {
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.btn-view {
+    background: #f0f4ff;
+    color: #0066cc;
+    border: 1px solid #c9d9f3;
+}
+.btn-view:hover {
+    background: #dfe8fb;
+}
+.btn-remove {
+    background: #0066cc;
+    color: #fff;
+}
+.btn-remove:hover {
+    background: #0054a3;
+}
+.collect-empty {
+    border: 1px dashed #bfd4ff;
+    background: #f7fbff;
+    color: #333;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+@media (max-width: 900px) {
+    .collect-item .item-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .collect-actions {
+        justify-content: flex-start;
+    }
+}

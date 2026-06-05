@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>搜索结果 - 计算机学习资源导航站</title>
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/collection.css">
+    <link rel="stylesheet" href="./css/learn.css">
+    <style>
+        .resource-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+        .resource-cards .card { background:#fff; border:1px solid #eee; border-radius:8px; padding:14px; box-shadow:0 4px 10px rgba(0,0,0,0.03); display:flex; gap:12px; align-items:flex-start; }
+        .card img { width: 96px; height: 128px; object-fit:cover; border-radius:4px; }
+        .card-info { flex:1; }
+        @media (max-width:900px){ .resource-cards{ grid-template-columns:1fr; } }
+    </style>
+</head>
+<body>
+    <header class="header-top">
+        <div class="logo"><a href="./index.html" style="color: #333; text-decoration: none;">计算机学习资源导航站</a></div>
+        <input type="text" class="search-box" placeholder="搜索学习资源...">
+    </header>
+    <nav class="nav-main">
+        <ul>
+            <li>
+                <a href="#">学习区</a>
+                <ul class="sub-nav">
+                    <li><a href="./learn_c.html">C/C++</a></li>
+                    <li><a href="./learn_java.html">Java</a></li>
+                    <li><a href="./learn_ds.html">数据结构与算法</a></li>
+                    <li><a href="./learn_tool.html">开发工具教程</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">讨论区</a>
+                <ul class="sub-nav">
+                    <li><a href="./discuss_question.html">学习问题交流</a></li>
+                    <li><a href="./discuss_experience.html">工作经验分享</a></li>
+                    <li><a href="./collect.html">收藏页</a></li>
+                </ul>
+            </li>
+            <li><a href="./feedback.html">反馈页</a></li>
+            <li><a href="./about.html">关于我们</a></li>
+        </ul>
+    </nav>
+
+    <main class="resource-nav" style="max-width:1100px; margin:20px auto;">
+        <h3 class="resource-title" id="results-title">搜索结果</h3>
+        <div id="results-count" style="color:#666; margin-bottom:12px"></div>
+        <div class="resource-cards" id="results-container"></div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-text">
+            <p>资源来源：公开免费学习平台整理 | 免责声明：本站仅作学习交流使用，不涉及商业用途</p>
+            <p>© 2026 计算机学习资源导航站 - 高效学习，快乐编程</p>
+        </div>
+    </footer>
+    <script src="./js/search_results.js"></script>
+    <script src="./js/search.js"></script>
+</body>
+</html>
